@@ -3,9 +3,9 @@
 **Aluno:** Sérgio Pinton Pavanelli  
 **RA:** 123220202  
 **Unidade Curricular:** Estruturas de Dados e Análise de Algoritmos (0006963)  
-**Professor:** Alexandre "Montanha" de Oliveira  
+**Professor:** Alexandre de Oliveira  
 **UniBH — 2026/1**  
-**Data:** 14/04/2026  
+
 
 ---
 
@@ -434,5 +434,3 @@ A dicotomia entre "solução ideal" e "solução possível" é um dos dilemas ma
 Essa lógica se estende além dos algoritmos: vale para arquitetura de sistemas (um design simples e robusto supera uma arquitetura "perfeita" que nunca é entregada), para testes (cobertura de 85% com testes reais supera 100% com mocks frágeis) e para decisões de produto. O engenheiro maduro reconhece que **otimizar além do necessário é um desperdício de recurso computacional e humano**. O limiar muda conforme o contexto — sistemas de controle aéreo ou cirurgia assistida por robô demandam soluções muito mais próximas do ótimo — mas o princípio permanece: o valor de uma solução é determinado pelo seu impacto real, não pela sua perfeição teórica.
 
 ---
-
-*Professor Alexandre Montanha — Estruturas de Dados e Análise de Algoritmos (0006963) — UniBH 2026/1*
